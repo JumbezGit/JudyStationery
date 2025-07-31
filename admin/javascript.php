@@ -1,0 +1,16 @@
+<script src="../assets/vendor/jquery/jquery.min.js"></script>
+<script src="../assets/vendor/js/demo/datatables-demo.js"></script>
+<script src="../assets/vendor/jquery3/jquery-3.4.1.min.js"></script>
+<script src="../assets/vendor/bootstrap4/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/bootstrap-5.0.2/js/"></script>
+<script src="../assets/bootstrap-5.0.2/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/vendor/fontawesome5/js/solid.min.js"></script>
+<script src="../assets/vendor/fontawesome5/js/fontawesome.min.js"></script>
+<script src="../assets/DataTables/datatables.min.js"></script>
+<script src="../assets/js/script.js"></script>
+<script src="../assets/js/validation.js"></script>
+<script src="../assets/js/viewImage.js"></script>
+<script src="../assets/js/clock.js"></script>
+<script src="../assets/js/sideCollapse.js"></script>
+<script src="../assets/js/showpwd.js"></script>
